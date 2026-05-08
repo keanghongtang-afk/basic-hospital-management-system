@@ -1,0 +1,18 @@
+[
+    {
+        "date": "2026-02-25 13:29:13",
+        "diagnosis": "Flu",
+        "treatment": "rest",
+        "medications": [
+            "sleep"
+        ]
+    },
+    {
+        "date": "2026-03-04 15:28:14",
+        "diagnosis": "Kvas nek thea",
+        "treatment": "trv ka lina dek aob",
+        "medications": [
+            "lina"
+        ]
+    }
+]

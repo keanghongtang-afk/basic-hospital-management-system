@@ -1,0 +1,18 @@
+{
+  "test_auto": {
+    "id": "test_auto",
+    "title": "Auto Test",
+    "author": "Tester",
+    "genre": "Test",
+    "avail": false,
+    "stock": 0
+  },
+  "12345": {
+    "id": "12345",
+    "title": "string",
+    "author": "string",
+    "genre": "string",
+    "avail": true,
+    "stock": 8
+  }
+}
